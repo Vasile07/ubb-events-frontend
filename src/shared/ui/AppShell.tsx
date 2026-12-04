@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../../features/auth/AuthProvider";
 import { Avatar, Icon } from "./LayoutComponents";
+import { LanguageSelector } from "./LanguageSelector";
 
 function isPathActive(pathname: string, href: string) {
   if (href === "/events") return pathname === "/events" || pathname.startsWith("/events/");
@@ -88,6 +89,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           )}
         </nav>
         <div className="app-shell-actions">
+          <LanguageSelector />
           <button type="button" data-testid="notification-button" className="app-icon-button" aria-label="Notifications"><Icon name="bell" /></button>
           <Link to="/profile" data-testid="profile-link" className={profileActive ? "app-profile is-active" : "app-profile"}>
             <Avatar firstName={user?.firstName ?? ""} lastName={user?.lastName ?? ""} size={36} />
