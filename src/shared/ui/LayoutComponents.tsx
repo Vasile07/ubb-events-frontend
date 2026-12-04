@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type HTMLAttributes, type ReactNode } from "react";
+import { LanguageSelector } from "./LanguageSelector";
 
 export type IconName =
   | "calendar" | "pin" | "clock" | "users" | "building" | "bell" | "check" | "x" | "plus"
@@ -102,6 +103,7 @@ export function AuthLayout({
         <footer className="ui-auth-footer">{footer}</footer>
       </aside>
       <section className="ui-auth-panel" aria-label="Authentication form">
+        <div className="ui-auth-language"><LanguageSelector /></div>
         <div className="ui-auth-form-content">{children}</div>
       </section>
     </div>

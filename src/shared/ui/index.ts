@@ -8,3 +8,4 @@ export * from "./LayoutComponents";
 export * from "./FeedbackComponents";
 export * from "./AppShell";
 export * from "./EventCard";
+export * from "./LanguageSelector";
